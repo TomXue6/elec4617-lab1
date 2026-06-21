@@ -74,3 +74,4 @@ ylabel('Impedance angle (Radian)','fontsize',textsize,'fontweight','normal');
 h=gca;
 set(h,'FontSize',textsize,'fontweight','normal');
 title('Impedance angle');
+disp("MATLAB script finished successfully.");
